@@ -1,0 +1,12 @@
+# Core
+numpy>=1.21
+scikit-learn>=1.1
+xgboost>=1.7
+imbalanced-learn>=0.10
+
+# Experiment tracking
+mlflow>=2.5
+dagshub>=0.3
+
+# Optional (for local dev)
+notebook>=7.0
